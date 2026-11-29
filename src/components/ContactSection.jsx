@@ -33,7 +33,7 @@ export default function ContactSection() {
             Get In Touch
           </h2>
           <p className="mt-3 text-zinc-400 max-w-xl mx-auto text-sm sm:text-base">
-            Interested in software engineering, AI/ML, or potential collaborations? Feel free to reach out directly through any of the channels below.
+            Want to get in touch? Feel free to reach out through any of the links below. I'd be happy to connect!
           </p>
         </div>
 
