@@ -1,12 +1,10 @@
 import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import TechStackBanner from './components/TechStackBanner';
 import AboutSection from './components/AboutSection';
-import SkillsSection from './components/SkillsSection';
+import TechStackBanner from './components/TechStackBanner';
 import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
-import AchievementsSection from './components/AchievementsSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 import StackSpecsModal from './components/StackSpecsModal';
@@ -24,15 +22,13 @@ function App() {
       {/* Navigation Header */}
       <Navbar onOpenStackModal={() => setIsStackModalOpen(true)} />
 
-      {/* Main Content Sections */}
+      {/* Main Content Sections: About, Stack, Experience, Projects, Contact */}
       <main className="flex-1 space-y-4">
         <Hero onOpenStackModal={() => setIsStackModalOpen(true)} />
         <AboutSection />
         <TechStackBanner />
-        <SkillsSection />
-        <ProjectsSection />
         <ExperienceSection />
-        <AchievementsSection />
+        <ProjectsSection />
         <ContactSection />
       </main>
 

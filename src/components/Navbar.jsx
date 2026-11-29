@@ -17,10 +17,8 @@ export default function Navbar({ onOpenStackModal }) {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Stack', href: '#stack' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Achievements', href: '#achievements' },
     { name: 'Contact', href: '#contact' },
   ];
 
