@@ -53,9 +53,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="max-w-2xl text-base sm:text-lg text-zinc-400 mb-10 leading-relaxed font-light"
+          className="max-w-2xl text-base sm:text-lg text-zinc-300 mb-10 leading-relaxed font-normal"
         >
-          {portfolioInfo.tagline} Specialized in <span className="text-zinc-200 font-medium">Tree-sitter RAG chunking</span>, <span className="text-zinc-200 font-medium">Redis-backed microservice engines</span>, and <span className="text-zinc-200 font-medium">isolated Docker sandbox evaluation</span>.
+          {portfolioInfo.tagline}
         </motion.p>
 
         {/* Call to Actions */}
