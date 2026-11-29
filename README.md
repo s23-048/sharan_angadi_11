@@ -1,12 +1,17 @@
 # Sharanabasava — Portfolio Website
 
-A personal portfolio website for **Sharanabasava**, an AI/ML & Software Engineer specializing in repository-scale RAG systems, distributed remote code execution engines, and machine learning models.
+A modern, responsive personal portfolio website for **Sharanabasava**, an AI/ML & Software Engineer specializing in repository-scale RAG systems, high-throughput distributed engines, and intelligent machine learning solutions.
+
+---
+
+### 🌐 Live Production URL
+👉 **[https://sharan-angadi-11.vercel.app/](https://sharan-angadi-11.vercel.app/)**
 
 ---
 
 ## 🛠️ Technology Stack Specification
 
-| Purpose | Technology | Details |
+| Purpose | Technology | Implementation Details |
 | :--- | :--- | :--- |
 | **Frontend** | React (18+) | Component-driven reactive UI architecture |
 | **Build tool** | Vite | Ultra-fast development server & optimized production bundling |
@@ -18,26 +23,36 @@ A personal portfolio website for **Sharanabasava**, an AI/ML & Software Engineer
 
 ---
 
-## 🎨 Background Integration
+## 🎨 Design & Background Integration
 
-The application integrates the custom textured black crumpled paper canvas (`public/images/bg-paper.jpg`) with fixed viewport scaling, contrast filtering, and radial vignette overlays for contrast and readability.
+The application integrates a custom textured black crumpled paper canvas (`public/images/bg-paper.jpg`) with fixed viewport scaling, contrast filtering, and subtle radial vignette overlays to ensure optimal contrast and readability.
 
 ---
 
-## 🚀 Getting Started
+## 📂 Project Sections
+
+- **Hero:** Personal introduction, tagline, key metrics, and direct action links.
+- **About:** Undergrad program details at Siddaganga Institute of Technology (B.E. CSE AI & ML, CGPA: 8.27), categorized technical competencies (*Languages, AI/ML & Vector DBs, Backend, Databases, Tools*), and competitive awards.
+- **Experience:** Honna Education — Odoo Developer Intern timeline, responsibilities, and technologies used.
+- **Projects:** Interactive showcases for **CodeQuery** (Repository-Scale Code RAG), **CodeSpace** (Remote Code Execution Engine), and **SkyShield** (Aviation Safety ML Platform) with dedicated architecture modals.
+- **Contact:** Direct email copy, direct phone dial, LinkedIn, GitHub, and location information.
+
+---
+
+## 🚀 Local Development
 
 ### Prerequisites
 - Node.js (v18 or higher recommended)
 - npm or pnpm
 
-### Installation
+### Setup
 ```bash
 git clone https://github.com/s23-048/portfolio_me.git
 cd portfolio_me
 npm install
 ```
 
-### Development
+### Run Locally
 ```bash
 npm run dev
 ```
@@ -49,19 +64,13 @@ npm run build
 ```
 The compiled production assets will be generated in `dist/`.
 
-### Deployment to Vercel
-Deploy directly via Vercel CLI or by linking your GitHub repository to Vercel:
-```bash
-npm i -g vercel
-vercel
-```
-
 ---
 
-## 👤 Profile Information
+## 👤 Profile & Contact
 - **Name:** Sharanabasava
 - **Degree:** B.E. in Computer Science and Engineering (AI & ML), CGPA: 8.27
-- **Institution:** Siddaganga Institute of Technology, Tumkur
+- **Institution:** Siddaganga Institute of Technology, Tumkur, India
+- **Live Portfolio:** [sharan-angadi-11.vercel.app](https://sharan-angadi-11.vercel.app/)
 - **Email:** [sharanabasava.1si23ci048@gmail.com](mailto:sharanabasava.1si23ci048@gmail.com)
 - **LinkedIn:** [sharan-angadi](https://linkedin.com/in/sharan-angadi)
 - **GitHub:** [s23-048](https://github.com/s23-048)
