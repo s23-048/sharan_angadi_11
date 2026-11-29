@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowUp, Github, Linkedin, Mail, Heart, Sparkles, Terminal } from 'lucide-react';
 import { portfolioInfo } from '../data/portfolioData';
 
-export default function Footer({ onOpenStackModal }) {
+export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -28,13 +28,10 @@ export default function Footer({ onOpenStackModal }) {
 
         {/* Center Tech Stack Pills */}
         <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-mono text-zinc-400">
-          <button
-            onClick={onOpenStackModal}
-            className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 hover:border-cyan-400 text-zinc-300 hover:text-cyan-300 transition-colors"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-            <span>React • Vite • Tailwind • Lucide • Framer Motion • Vercel • GitHub</span>
-          </button>
+          <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-zinc-400">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span>Available for Opportunities</span>
+          </div>
         </div>
 
         {/* Right Actions */}

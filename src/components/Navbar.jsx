@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Terminal, Github, Linkedin, Mail, ExternalLink, Code2 } from 'lucide-react';
+import { Menu, X, Terminal, Github, Linkedin, Mail } from 'lucide-react';
 import { portfolioInfo } from '../data/portfolioData';
 
-export default function Navbar({ onOpenStackModal }) {
+export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -16,7 +16,6 @@ export default function Navbar({ onOpenStackModal }) {
 
   const navLinks = [
     { name: 'About', href: '#about' },
-    { name: 'Stack', href: '#stack' },
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
     { name: 'Contact', href: '#contact' },
@@ -52,7 +51,7 @@ export default function Navbar({ onOpenStackModal }) {
             <a
               key={link.name}
               href={link.href}
-              className="px-3.5 py-1 text-sm font-medium text-zinc-300 hover:text-cyan-400 transition-colors rounded-full hover:bg-zinc-800/50"
+              className="px-4 py-1 text-sm font-medium text-zinc-300 hover:text-cyan-400 transition-colors rounded-full hover:bg-zinc-800/50"
             >
               {link.name}
             </a>
@@ -61,15 +60,6 @@ export default function Navbar({ onOpenStackModal }) {
 
         {/* Action Buttons */}
         <div className="hidden lg:flex items-center gap-3">
-          <button
-            onClick={onOpenStackModal}
-            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono rounded-lg bg-zinc-900/80 border border-cyan-500/30 text-cyan-300 hover:bg-cyan-950/40 hover:border-cyan-400 transition-all shadow-sm"
-            title="View tech stack requested for this portfolio"
-          >
-            <Code2 className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Stack Specs</span>
-          </button>
-
           <a
             href={portfolioInfo.github}
             target="_blank"
@@ -98,12 +88,6 @@ export default function Navbar({ onOpenStackModal }) {
 
         {/* Mobile Hamburger */}
         <div className="md:hidden flex items-center gap-2">
-          <button
-            onClick={onOpenStackModal}
-            className="p-2 rounded-lg bg-zinc-900/80 border border-cyan-500/30 text-cyan-300 text-xs flex items-center gap-1"
-          >
-            <Code2 className="w-3.5 h-3.5" />
-          </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2 rounded-lg bg-zinc-900/80 border border-zinc-800 text-zinc-300 hover:text-white"

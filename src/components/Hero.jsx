@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Terminal, ArrowUpRight, Github, Linkedin, Mail, Phone, Sparkles, Cpu, ShieldCheck, Database, Award, ArrowDown } from 'lucide-react';
 import { portfolioInfo } from '../data/portfolioData';
 
-export default function Hero({ onOpenStackModal }) {
+export default function Hero() {
   return (
     <section className="relative min-h-[92vh] flex items-center justify-center pt-28 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
       
@@ -80,14 +80,6 @@ export default function Hero({ onOpenStackModal }) {
             <Mail className="w-4 h-4 text-cyan-400" />
             <span>Contact Me</span>
           </a>
-
-          <button
-            onClick={onOpenStackModal}
-            className="flex items-center gap-2 px-5 py-3 rounded-xl bg-zinc-900/40 border border-dashed border-cyan-500/40 text-cyan-300 font-mono text-xs hover:bg-cyan-950/30 hover:border-cyan-400 transition-all"
-          >
-            <Sparkles className="w-4 h-4 text-amber-400" />
-            <span>Portfolio Stack Specs</span>
-          </button>
         </motion.div>
 
         {/* Quick Social & Contact Bar */}
