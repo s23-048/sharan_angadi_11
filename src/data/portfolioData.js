@@ -1,7 +1,7 @@
 export const portfolioInfo = {
   name: "Sharanabasava",
   role: "AI/ML & Software Engineer",
-  tagline: "I'm a Computer Science student with a keen interest in software development and artificial intelligence. I enjoy exploring new technologies, solving problems, and continuously learning along the way. I'm always open to new challenges, experiences, and opportunities to grow as a developer.",
+  tagline: "I'm a Computer Science student with a keen interest in software development and artificial intelligence. I enjoy exploring new technologies and continuously learning along the way.",
   location: "Tumkur, India",
   cgpa: "8.27",
   email: "sharanabasava.1si23ci048@gmail.com",
