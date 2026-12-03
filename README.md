@@ -47,8 +47,8 @@ The application integrates a custom textured black crumpled paper canvas (`publi
 
 ### Setup
 ```bash
-git clone https://github.com/s23-048/portfolio_me.git
-cd portfolio_me
+git clone https://github.com/s23-048/sharan_angadi_11.git
+cd sharan_angadi_11
 npm install
 ```
 
